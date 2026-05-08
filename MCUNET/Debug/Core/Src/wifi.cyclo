@@ -1,0 +1,14 @@
+../Core/Src/wifi.c:18:20:WIFI_SPI_Receive	4
+../Core/Src/wifi.c:52:20:WIFI_SPI_Transmit	3
+../Core/Src/wifi.c:75:20:WIFI_Init	4
+../Core/Src/wifi.c:125:20:WIFI_SendATCommand	6
+../Core/Src/wifi.c:167:20:WIFI_CreateNewNetwork	1
+../Core/Src/wifi.c:215:20:WIFI_WebServerInit	1
+../Core/Src/wifi.c:247:20:WIFI_WebServerListen	5
+../Core/Src/wifi.c:319:27:WIFI_WebServerHandleRequest	1
+../Core/Src/wifi.c:330:20:WIFI_JoinNetwork	8
+../Core/Src/wifi.c:415:20:WIFI_MQTTClientInit	2
+../Core/Src/wifi.c:484:20:WIFI_MQTTPublish	1
+../Core/Src/wifi.c:517:7:WIFI_ResolveDNS	11
+../Core/Src/wifi.c:569:20:WIFI_HTTPGet	5
+../Core/Src/wifi.c:668:6:trimstr	7

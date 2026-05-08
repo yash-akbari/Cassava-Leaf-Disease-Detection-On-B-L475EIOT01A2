@@ -1,0 +1,792 @@
+[D:AiRunner] creating "AiRunner" object (v3.2)
+[D:AiRunner] resolving('desc' parameter: 'serial')..
+[D:AiRunner] creating <stm_ai_runner.pb_mgr_drv.AiPbMsg object at 0x000001857FC79ED0> (v2.1)
+[D:AiRunner] creating <stm_ai_runner.serial_hw_drv.SerialHwDriver object at 0x00000185027C36D0>
+[D:AiRunner] 'desc' parameter for 'AiPbMsg' driver: ''
+[D:AiRunner] connecting..
+[D:AiRunner] baud=115200 device=None timeout=0.1 io_hw_log=None
+[D:AiRunner] 0: {'type': 'serial', 'device': 'COM9', 'desc': 'STMicroelectronics STLink Virtual COM Port (COM9)', 'hwid': 'USB VID:PID=0483:374B SER=066DFF495277504867194044 LOCATION=1-1:x.2'}
+[D:AiRunner] -> [sync msg]
+[D:AiRunner]    version: 770
+[D:AiRunner]    capability: 1
+[D:AiRunner]    rtid: 65793
+[D:AiRunner] <- [sync msg]
+[D:AiRunner] CMD_SYNC v3.2
+[D:AiRunner] connection successful
+[D:AiRunner] -> [sys_info msg]
+[D:AiRunner]    devid: 1045
+[D:AiRunner]    sclock: 80000000
+[D:AiRunner]    hclock: 80000000
+[D:AiRunner]    cache: 16844292
+[D:AiRunner]    com_param: 0
+[D:AiRunner] <- [sys_info msg]
+[D:AiRunner] set packet size to 32/32 bytes
+[D:AiRunner] -> [model_info msg]
+[D:AiRunner]    name: "network"
+[D:AiRunner]    rtid: 65793
+[D:AiRunner]    signature: "0xd31562f188ef2419866a66f7249a6102"
+[D:AiRunner]    compile_datetime: "Apr 20 2026 15:06:35"
+[D:AiRunner]    runtime_version: 201326592
+[D:AiRunner]    tool_version: 67108864
+[D:AiRunner]    n_macc: 1863176
+[D:AiRunner]    n_nodes: 8
+[D:AiRunner]    n_inputs: 1
+[D:AiRunner]    inputs {
+[D:AiRunner]      name: ""
+[D:AiRunner]      format: 8651840
+[D:AiRunner]      size: 6912
+[D:AiRunner]      n_dims: 1677721604
+[D:AiRunner]      dims: 1
+[D:AiRunner]      dims: 48
+[D:AiRunner]      dims: 48
+[D:AiRunner]      dims: 3
+[D:AiRunner]      scale: 0.003921569
+[D:AiRunner]      zeropoint: -128
+[D:AiRunner]      addr: 536876988
+[D:AiRunner]      flags: 1025
+[D:AiRunner]    }
+[D:AiRunner]    n_outputs: 1
+[D:AiRunner]    outputs {
+[D:AiRunner]      name: ""
+[D:AiRunner]      format: 8651840
+[D:AiRunner]      size: 5
+[D:AiRunner]      n_dims: 1677721602
+[D:AiRunner]      dims: 1
+[D:AiRunner]      dims: 5
+[D:AiRunner]      scale: 0.00390625
+[D:AiRunner]      zeropoint: -128
+[D:AiRunner]      addr: 536875148
+[D:AiRunner]      flags: 1026
+[D:AiRunner]    }
+[D:AiRunner]    n_activations: 1
+[D:AiRunner]    activations {
+[D:AiRunner]      name: ""
+[D:AiRunner]      format: 263232
+[D:AiRunner]      size: 13708
+[D:AiRunner]      n_dims: 67108865
+[D:AiRunner]      dims: 13708
+[D:AiRunner]      scale: 0.0
+[D:AiRunner]      zeropoint: 0
+[D:AiRunner]      addr: 536870912
+[D:AiRunner]      flags: 8
+[D:AiRunner]    }
+[D:AiRunner]    n_params: 10
+[D:AiRunner]    params {
+[D:AiRunner]      name: ""
+[D:AiRunner]      format: 263232
+[D:AiRunner]      size: 216
+[D:AiRunner]      n_dims: 67108865
+[D:AiRunner]      dims: 216
+[D:AiRunner]      scale: 0.0
+[D:AiRunner]      zeropoint: 0
+[D:AiRunner]      addr: 134448672
+[D:AiRunner]      flags: 1032
+[D:AiRunner]    }
+[D:AiRunner]    params {
+[D:AiRunner]      name: ""
+[D:AiRunner]      format: 263232
+[D:AiRunner]      size: 32
+[D:AiRunner]      n_dims: 67108865
+[D:AiRunner]      dims: 32
+[D:AiRunner]      scale: 0.0
+[D:AiRunner]      zeropoint: 0
+[D:AiRunner]      addr: 134448888
+[D:AiRunner]      flags: 1032
+[D:AiRunner]    }
+[D:AiRunner]    params {
+[D:AiRunner]      name: ""
+[D:AiRunner]      format: 263232
+[D:AiRunner]      size: 1152
+[D:AiRunner]      n_dims: 67108865
+[D:AiRunner]      dims: 1152
+[D:AiRunner]      scale: 0.0
+[D:AiRunner]      zeropoint: 0
+[D:AiRunner]      addr: 134448920
+[D:AiRunner]      flags: 1032
+[D:AiRunner]    }
+[D:AiRunner]    params {
+[D:AiRunner]      name: ""
+[D:AiRunner]      format: 263232
+[D:AiRunner]      size: 64
+[D:AiRunner]      n_dims: 67108865
+[D:AiRunner]      dims: 64
+[D:AiRunner]      scale: 0.0
+[D:AiRunner]      zeropoint: 0
+[D:AiRunner]      addr: 134450072
+[D:AiRunner]      flags: 1032
+[D:AiRunner]    }
+[D:AiRunner]    params {
+[D:AiRunner]      name: ""
+[D:AiRunner]      format: 263232
+[D:AiRunner]      size: 4608
+[D:AiRunner]      n_dims: 67108865
+[D:AiRunner]      dims: 4608
+[D:AiRunner]      scale: 0.0
+[D:AiRunner]      zeropoint: 0
+[D:AiRunner]      addr: 134450136
+[D:AiRunner]      flags: 1032
+[D:AiRunner]    }
+[D:AiRunner]    params {
+[D:AiRunner]      name: ""
+[D:AiRunner]      format: 263232
+[D:AiRunner]      size: 128
+[D:AiRunner]      n_dims: 67108865
+[D:AiRunner]      dims: 128
+[D:AiRunner]      scale: 0.0
+[D:AiRunner]      zeropoint: 0
+[D:AiRunner]      addr: 134454744
+[D:AiRunner]      flags: 1032
+[D:AiRunner]    }
+[D:AiRunner]    params {
+[D:AiRunner]      name: ""
+[D:AiRunner]      format: 263232
+[D:AiRunner]      size: 4096
+[D:AiRunner]      n_dims: 67108865
+[D:AiRunner]      dims: 4096
+[D:AiRunner]      scale: 0.0
+[D:AiRunner]      zeropoint: 0
+[D:AiRunner]      addr: 134454872
+[D:AiRunner]      flags: 1032
+[D:AiRunner]    }
+[D:AiRunner]    params {
+[D:AiRunner]      name: ""
+[D:AiRunner]      format: 263232
+[D:AiRunner]      size: 512
+[D:AiRunner]      n_dims: 67108865
+[D:AiRunner]      dims: 512
+[D:AiRunner]      scale: 0.0
+[D:AiRunner]      zeropoint: 0
+[D:AiRunner]      addr: 134458968
+[D:AiRunner]      flags: 1032
+[D:AiRunner]    }
+[D:AiRunner]    params {
+[D:AiRunner]      name: ""
+[D:AiRunner]      format: 263232
+[D:AiRunner]      size: 640
+[D:AiRunner]      n_dims: 67108865
+[D:AiRunner]      dims: 640
+[D:AiRunner]      scale: 0.0
+[D:AiRunner]      zeropoint: 0
+[D:AiRunner]      addr: 134459480
+[D:AiRunner]      flags: 1032
+[D:AiRunner]    }
+[D:AiRunner]    params {
+[D:AiRunner]      name: ""
+[D:AiRunner]      format: 263232
+[D:AiRunner]      size: 20
+[D:AiRunner]      n_dims: 67108865
+[D:AiRunner]      dims: 20
+[D:AiRunner]      scale: 0.0
+[D:AiRunner]      zeropoint: 0
+[D:AiRunner]      addr: 134460120
+[D:AiRunner]      flags: 1032
+[D:AiRunner]    }
+[D:AiRunner]    runtime_desc: "GCC 13.3.1 2CA1F59F"
+[D:AiRunner]    n_install_time: 0.0
+[D:AiRunner]    n_init_time: 0.027675
+[D:AiRunner] <- [model_info msg]
+[D:AiRunner] RT_DECODER: ST.AI (st-ai api), id=0x10101, compiler=GCC, act=True, params=True, macc=True
+[D:AiRunner] DEV_DECODER: stm32 family - 0x415 - STM32L4x6xx @80/80MHz, ['fpu', 'art_lat=4', 'art_icache', 'art_dcache']
+[D:AiRunner] discover() found="network"
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 62%) Ticks: 5804020
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 0.8%, CBSD : 1.2%, CGM : 26.2%, CMD : 62.9%, Healthy : 8.2%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804020] dur=72.550ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.550ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 4 (Conf: 31%) Ticks: 5804007
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 5.5%, CBSD : 7.4%, CGM : 25.8%, CMD : 29.7%, Healthy : 31.6%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804007] dur=72.550ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.550ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 30%) Ticks: 5804085
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 14.8%, CBSD : 14.1%, CGM : 17.6%, CMD : 30.1%, Healthy : 23.0
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804085] dur=72.551ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.551ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 2 (Conf: 41%) Ticks: 5803645
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 2.0%, CBSD : 2.0%, CGM : 41.4%, CMD : 30.5%, Healthy : 24.2%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803645] dur=72.546ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.546ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 87%) Ticks: 5804683
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 0.4%, CBSD : 2.0%, CGM : 6.3%, CMD : 87.5%, Healthy : 3.9%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804683] dur=72.559ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.559ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 33%) Ticks: 5804258
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 8.2%, CBSD : 14.5%, CGM : 17.2%, CMD : 34.0%, Healthy : 25.8%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804258] dur=72.553ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.553ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 80%) Ticks: 5804454
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 0.4%, CBSD : 1.6%, CGM : 14.8%, CMD : 80.1%, Healthy : 3.1%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804454] dur=72.556ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.556ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 66%) Ticks: 5803649
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 1.6%, CBSD : 10.5%, CGM : 12.5%, CMD : 66.8%, Healthy : 8.2%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803649] dur=72.546ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.546ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 50%) Ticks: 5803720
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 0.4%, CBSD : 0.8%, CGM : 38.7%, CMD : 50.8%, Healthy : 9.0%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803720] dur=72.547ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.547ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 76%) Ticks: 5803673
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 2.3%, CBSD : 3.5%, CGM : 9.8%, CMD : 77.0%, Healthy : 7.4%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803673] dur=72.546ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.546ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 0 (Conf: 36%) Ticks: 5804400
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 36.3%, CBSD : 21.5%, CGM : 6.3%, CMD : 3.1%, Healthy : 32.8%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804400] dur=72.555ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.555ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 89%) Ticks: 5803547
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 0.4%, CBSD : 4.7%, CGM : 3.5%, CMD : 89.5%, Healthy : 2.0%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803547] dur=72.544ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.544ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 0 (Conf: 40%) Ticks: 5803678
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 40.2%, CBSD : 21.9%, CGM : 3.5%, CMD : 2.3%, Healthy : 32.0%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803678] dur=72.546ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.546ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 75%) Ticks: 5803853
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 2.0%, CBSD : 4.7%, CGM : 10.5%, CMD : 75.0%, Healthy : 7.8%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803853] dur=72.548ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.548ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 83%) Ticks: 5803790
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 0.8%, CBSD : 5.1%, CGM : 7.4%, CMD : 83.2%, Healthy : 3.5%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803790] dur=72.547ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.547ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 0 (Conf: 42%) Ticks: 5804430
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 42.6%, CBSD : 17.6%, CGM : 5.1%, CMD : 4.3%, Healthy : 30.5%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804430] dur=72.555ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.555ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 51%) Ticks: 5804047
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 0.8%, CBSD : 1.6%, CGM : 34.8%, CMD : 52.0%, Healthy : 10.5%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804047] dur=72.551ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.551ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 1 (Conf: 35%) Ticks: 5804378
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 19.5%, CBSD : 35.9%, CGM : 5.9%, CMD : 22.7%, Healthy : 16.0%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804378] dur=72.555ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.555ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 2 (Conf: 50%) Ticks: 5803815
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 1.6%, CBSD : 2.3%, CGM : 50.0%, CMD : 10.5%, Healthy : 35.5%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803815] dur=72.548ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.548ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 0 (Conf: 30%) Ticks: 5804555
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 30.9%, CBSD : 27.7%, CGM : 5.9%, CMD : 9.8%, Healthy : 25.8%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804555] dur=72.557ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.557ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 60%) Ticks: 5803793
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 0.8%, CBSD : 3.5%, CGM : 27.0%, CMD : 60.5%, Healthy : 8.2%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803793] dur=72.547ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.547ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 4 (Conf: 48%) Ticks: 5804540
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 17.2%, CBSD : 11.7%, CGM : 16.0%, CMD : 6.6%, Healthy : 48.4%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804540] dur=72.557ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.557ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 0 (Conf: 36%) Ticks: 5804683
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 36.3%, CBSD : 18.8%, CGM : 7.0%, CMD : 6.3%, Healthy : 31.6%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804683] dur=72.559ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.559ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 43%) Ticks: 5803422
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 3.5%, CBSD : 3.1%, CGM : 28.1%, CMD : 43.8%, Healthy : 21.1%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803422] dur=72.543ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.543ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 80%) Ticks: 5804461
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 0.4%, CBSD : 1.6%, CGM : 13.7%, CMD : 80.9%, Healthy : 3.5%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804461] dur=72.556ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.556ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 2 (Conf: 55%) Ticks: 5803976
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 1.2%, CBSD : 2.0%, CGM : 55.5%, CMD : 10.2%, Healthy : 31.3%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803976] dur=72.550ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.550ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 2 (Conf: 47%) Ticks: 5804438
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 1.2%, CBSD : 1.6%, CGM : 47.7%, CMD : 24.2%, Healthy : 25.4%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804438] dur=72.555ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.555ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 4 (Conf: 29%) Ticks: 5804680
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 11.7%, CBSD : 27.7%, CGM : 12.9%, CMD : 18.4%, Healthy : 29.7
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804680] dur=72.559ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.559ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 2 (Conf: 31%) Ticks: 5803878
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 6.3%, CBSD : 7.0%, CGM : 31.3%, CMD : 23.8%, Healthy : 31.3%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803878] dur=72.548ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.548ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 1 (Conf: 46%) Ticks: 5804752
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 5.9%, CBSD : 46.5%, CGM : 7.0%, CMD : 28.1%, Healthy : 12.5%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804752] dur=72.559ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.559ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 83%) Ticks: 5803899
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 0.4%, CBSD : 3.1%, CGM : 7.8%, CMD : 83.6%, Healthy : 4.7%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803899] dur=72.549ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.549ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 2 (Conf: 37%) Ticks: 5804591
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 3.5%, CBSD : 6.6%, CGM : 37.5%, CMD : 19.9%, Healthy : 32.8%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804591] dur=72.557ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.557ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 80%) Ticks: 5804308
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 1.6%, CBSD : 2.0%, CGM : 9.8%, CMD : 80.5%, Healthy : 6.6%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804308] dur=72.554ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.554ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 0 (Conf: 37%) Ticks: 5804702
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 37.9%, CBSD : 22.3%, CGM : 3.1%, CMD : 2.0%, Healthy : 34.4%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804702] dur=72.559ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.559ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 1 (Conf: 32%) Ticks: 5804322
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 31.3%, CBSD : 32.4%, CGM : 5.1%, CMD : 5.5%, Healthy : 25.8%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804322] dur=72.554ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.554ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 4 (Conf: 33%) Ticks: 5804554
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 6.6%, CBSD : 21.1%, CGM : 19.1%, CMD : 19.5%, Healthy : 33.6%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804554] dur=72.557ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.557ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 57%) Ticks: 5803870
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 2.3%, CBSD : 4.3%, CGM : 23.0%, CMD : 57.4%, Healthy : 12.5%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803870] dur=72.548ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.548ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 4 (Conf: 38%) Ticks: 5803205
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 29.3%, CBSD : 17.6%, CGM : 10.2%, CMD : 4.3%, Healthy : 38.3%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803205] dur=72.540ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.540ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 30%) Ticks: 5803993
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 7.8%, CBSD : 17.2%, CGM : 17.6%, CMD : 30.1%, Healthy : 27.3%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803993] dur=72.550ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.550ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 50%) Ticks: 5804407
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 2.7%, CBSD : 5.5%, CGM : 23.0%, CMD : 50.0%, Healthy : 18.8%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804407] dur=72.555ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.555ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 44%) Ticks: 5803930
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 2.3%, CBSD : 3.1%, CGM : 33.2%, CMD : 44.9%, Healthy : 16.8%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803930] dur=72.549ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.549ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 61%) Ticks: 5804724
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 3.1%, CBSD : 9.0%, CGM : 14.5%, CMD : 61.7%, Healthy : 11.3%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804724] dur=72.559ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.559ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 66%) Ticks: 5803587
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 0.4%, CBSD : 1.2%, CGM : 25.4%, CMD : 66.8%, Healthy : 6.3%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803587] dur=72.545ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.545ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 4 (Conf: 28%) Ticks: 5803893
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 23.8%, CBSD : 18.0%, CGM : 9.4%, CMD : 19.9%, Healthy : 28.9%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803893] dur=72.549ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.549ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 66%) Ticks: 5804530
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 3.5%, CBSD : 5.5%, CGM : 14.5%, CMD : 66.0%, Healthy : 10.5%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804530] dur=72.557ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.557ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 67%) Ticks: 5803594
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 2.3%, CBSD : 13.7%, CGM : 8.6%, CMD : 68.0%, Healthy : 7.8%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803594] dur=72.545ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.545ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 81%) Ticks: 5804873
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 0.4%, CBSD : 1.2%, CGM : 13.3%, CMD : 81.3%, Healthy : 3.5%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804873] dur=72.561ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.561ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 51%) Ticks: 5804173
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 1.2%, CBSD : 2.7%, CGM : 29.3%, CMD : 52.0%, Healthy : 14.5%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804173] dur=72.552ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.552ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 3 (Conf: 54%) Ticks: 5803418
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 1.6%, CBSD : 2.7%, CGM : 28.9%, CMD : 54.3%, Healthy : 12.9%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5803418] dur=72.543ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.543ms)
+[D:AiRunner] -> Requested RUN mode: Mode.IO_ONLY (param=0b1, option=0x1)
+[D:AiRunner]    SEND INPUT TENSOR #0 ((1, 48, 48, 3)/int8) last=True..
+[D:AiRunner]    ----------------------------------------
+[T:AiRunner]    [TARGET:1] [C-SIDE] Model 'network' running...
+[T:AiRunner]    [TARGET:1] [C-SIDE] Result: Class 2 (Conf: 61%) Ticks: 5804378
+[T:AiRunner]    [TARGET:1] [C-SIDE] Classifiction results: CBB : 0.4%, CBSD : 0.4%, CGM : 61.3%, CMD : 27.3%, Healthy : 10.2%
+[T:AiRunner]    [TARGET:1] [IOT] Uploading to ThingSpeak...
+[D:AiRunner]    INFERENCE DONE
+[D:AiRunner]     name="network" counters="CPU cycles"[5804378] dur=72.555ms id=0.0 type=0x0/NONE,"Output (0x0)"
+[D:AiRunner]    RECEIVE OUTPUT TENSOR #0 last=True..
+[D:AiRunner]     IOTensor: O_0, , 0x2000108c int8[1,5], 5 Bytes, QLinear(0.003906250,-128,int8)
+[D:AiRunner] <- done (target dur=72.555ms)
+[D:AiRunner] _release_all(Proto-buffer driver v2.1 (msg v3.2) (Serial driver v1.0 - COM9:115200) ['network'])
+[D:AiRunner] disconnect PB command sent..

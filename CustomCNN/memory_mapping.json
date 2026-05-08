@@ -1,0 +1,1 @@
+{"layersInExternalFlash":[],"layersInInternalFlash":[],"useExternalFlash":false,"useExternalRam":false,"memoryFootprint":{"activations":13708,"io":[0,0],"kernel_flash":26275,"kernel_ram":3052,"series":"stm32l4","toolchain":"arm-none-eabi-gcc (GNU Tools for STM32 14.3.rel1.20251027-0700) 14.3.1 20250623","toolchain_flash":0,"toolchain_ram":0,"weights":11468}}

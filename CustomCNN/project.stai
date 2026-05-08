@@ -1,0 +1,15 @@
+{
+  "toolchain": "STM32CubeIDE",
+  "variant": "Validation",
+  "fromMx": false,
+  "name": "B-L475E-IOT01A2",
+  "createdAt": 1771965277341,
+  "lastModified": 1771965435864,
+  "lastAccessed": 1771965277345,
+  "board": "B-L475E-IOT01A2",
+  "uartInstance": {
+    "usart": "USART1",
+    "txpin": "PB6",
+    "rxpin": "PB7"
+  }
+}
